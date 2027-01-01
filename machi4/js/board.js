@@ -1,5 +1,5 @@
 // 街の形。setMap で街をえらぶと、下の値がぜんぶ入れかわる（生きた束縛）
-import { DATA } from './maps.js?v=31';
+import { DATA } from './maps.js?v=32';
 export const MARKS = [{ name: 'しおり', icon: '🔖' }, { name: 'えんぴつ', icon: '✏️' }, { name: 'めがね', icon: '👓' }, { name: 'ランプ', icon: '💡' }];
 export const MAPS = DATA.map(d => ({ id: d.id, name: d.name, sub: d.sub, n: d.nodes.length, photo: d.photo }));
 export let MAP = null, AREAS = [], NODES = [], EDGES = [], WAYS = [], ADJ = [], DEPOT = 0, SHOPS = [], LAND = {}, BANKS = [0], dist = () => 0;

@@ -32,6 +32,7 @@ Kenney "Casino Audio" / "RPG Sounds" (Kenney Vleugels, kenney.nl) CC0 1.0 同梱
 公園・田畑・線路・高い建物・場所の位置：© OpenStreetMap contributors（ODbL 1.0） https://www.openstreetmap.org/copyright
   js/maps.js は OpenStreetMap のデータから作ったもので、同じ ODbL 1.0 で使えます。 https://opendatacommons.org/licenses/odbl/1-0/
 町の形と名前：「令和2年国勢調査町丁・字等別境界データ」（e-Stat）を加工／『国勢調査町丁・字等別境界データセット』（CODH作成・CC BY 4.0） https://geoshape.ex.nii.ac.jp/ka/
+埼玉県の市町村の形：国土交通省「国土数値情報（行政区域データ）」をもとにNIIが加工（CC BY-SA 4.0）をさらに加工 https://geoshape.ex.nii.ac.jp/city/ ／この形を使った埼玉県の地図の絵（img/map/saitama*.jpg）は CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 
 ==== 立体の街の質感（img/tex/*.jpg）====
 下の CC0 1.0 の写真を、小さくして色をととのえ、1枚にまとめたもの（道具/sozai.py）。本だな・格子の窓・水面のゆれは自作。

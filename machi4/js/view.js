@@ -1,7 +1,7 @@
 // 立体の街（ジオラマ）。地面は航空写真、建物は写真の質感、コマはなめらかなフィギュア
-import * as THREE from '../lib/three.module.min.js?v=31';
-import * as BD from './board.js?v=31';
-import { feeOf, COLORS } from './rules.js?v=31';
+import * as THREE from '../lib/three.module.min.js?v=32';
+import * as BD from './board.js?v=32';
+import { feeOf, COLORS } from './rules.js?v=32';
 // ---- 街の大きさ。地図が変わるたびに measure() で計算しなおす ----
 let NODES = [], AREAS = [], SHOPS = [], ADJ = [], LAND = {}, MAP = null, X0 = 0, X1 = 1, Y0 = 0, Y1 = 1, BX = 10, BZ = 10, GN = 1, DEP = 0, ROADS = [];
 const U = 6.6, H = 2.92, WX = x => (x - (X0 + X1) / 2) * U, WZ = y => (y - (Y0 + Y1) / 2) * U, W = n => [WX(n.x), WZ(n.y)];

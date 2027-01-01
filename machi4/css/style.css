@@ -135,3 +135,5 @@ body.play{position:fixed;inset:0;overflow:hidden;background:#62c8ff}body.play #m
 #ask .way{border-left:10px solid var(--w,#1d1430)}#ask .way u{background:var(--w,#ffe02e);color:#fff;border-color:var(--ink)}
 #toast{left:calc(150px + var(--pl))!important;top:calc(74px + var(--pt))!important;max-width:46%}#app.map #toast{left:calc(10px + var(--pl))!important}
 .cd.town h3{color:#b5500f}
+
+.ek{display:grid;grid-template-columns:1fr 1fr;gap:5px;max-height:142px;overflow-y:auto;margin:2px 0 8px}.ek button{min-height:40px;border:3px solid #cfc8da;border-radius:10px;background:#fff;font-family:var(--pop);font-weight:900;font-size:15px;line-height:1.1;padding:2px 4px;color:#1d1430}.ek button.on{border-color:#ef2f22;background:#ffe02e}

@@ -1,6 +1,6 @@
 // コンピューターの考え方。状態だけから決めるので、どの端末が動かしても同じ答えになる
-import { NODES, AREAS, SHOPS, inArea, dist, nearBank, ADJ } from './board.js?v=31';
-import * as R from './rules.js?v=31';
+import { NODES, AREAS, SHOPS, inArea, dist, nearBank, ADJ } from './board.js?v=32';
+import * as R from './rules.js?v=32';
 const hash = (g, k) => { let h = (g.seed ^ Math.imul(g.turn + 1, 2654435761) ^ Math.imul(k + 7, 40503)) >>> 0; h ^= h >>> 13; h = Math.imul(h, 1274126177) >>> 0; return ((h ^ h >>> 16) >>> 0) / 4294967296; };
 function avgFee(g, p) { let t = 0; for (const i of SHOPS) if (g.own[i] && g.own[i].o !== p) t += R.feeOf(g, i); return t / NODES.length; }
 function spot(g, p, i) { // そのマスに止まるうれしさ

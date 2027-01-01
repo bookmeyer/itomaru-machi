@@ -1,5 +1,5 @@
 // ルールだけの部分。画面も通信も知らない。reduce(状態, 操作) → 次の状態（できない操作は null）
-import { NODES, ADJ, SHOPS, AREAS, MARKS, DEPOT, MAP, setMap, inArea, nearBank } from './board.js?v=31';
+import { NODES, ADJ, SHOPS, AREAS, MARKS, DEPOT, MAP, setMap, inArea, nearBank } from './board.js?v=32';
 export const LENS = {
   s: { name: 'さくっと', min: 30, start: 2500, target: 7000, rounds: 15 },
   m: { name: 'ふつう', min: 60, start: 2500, target: 18000, rounds: 30 },
