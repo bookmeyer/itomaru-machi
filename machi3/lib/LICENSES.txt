@@ -1,0 +1,42 @@
+three.module.min.js : three 0.160.1 (MIT) cdn.jsdelivr.net/npm/three@0.160.1
+mqtt.min.js : mqtt 5.10.1 (MIT) cdn.jsdelivr.net/npm/mqtt@5.10.1
+qrcode.js : qrcode-generator 1.4.4 (MIT) cdn.jsdelivr.net/npm/qrcode-generator@1.4.4
+
+==== font/pop.woff ====
+M PLUS Rounded 1c (Black) から、この画面で使う字だけを取り出したもの。
+Copyright 2016 The Rounded M+ Project Authors.
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+http://scripts.sil.org/OFL
+
+==== snd/（効果音 se.mp3・BGM bgm_normal.mp3 / bgm_last.mp3）====
+すべて CC0 1.0 またはパブリックドメインの録音だけを材料に、このゲームのために組み立てたもの。曲はオリジナル。
+（CC0 1.0 : https://creativecommons.org/publicdomain/zero/1.0/ ・表示の義務はなし。出どころの控えとして書く）
+[楽器の1音ずつの録音]
+VSCO 2 Community Edition (Versilian Studios) CC0 1.0 https://github.com/sgossner/VSCO-2-CE
+Versilian Community Sample Library (VCSL) CC0 1.0 https://github.com/sgossner/VCSL
+[サイコロ・カード・チップ・硬貨・留め金・本・金づち]
+Kenney "Casino Audio" / "RPG Sounds" (Kenney Vleugels, kenney.nl) CC0 1.0 同梱の License.txt で確認。入手先 https://github.com/zuujis-cc0/opengameart-kenney-sound-effect
+[Wikimedia Commons の録音]
+車のクラクション Car Horn.wav (15HPanska_Ruttner_Jan) CC0 https://commons.wikimedia.org/wiki/File:Car_Horn.wav
+ディーゼルのエンジン Nmbs class41-departing.ogg (Bert76) CC0 https://commons.wikimedia.org/wiki/File:Nmbs_class41-departing.ogg
+電車の車輪 Стук колёс поезда.ogg (Ural-66) CC0 https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D1%83%D0%BA_%D0%BA%D0%BE%D0%BB%D1%91%D1%81_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%B0.ogg
+電車の警笛 The horn of a Bluebird railcar.ogg (NIRVAAN222222) CC0 https://commons.wikimedia.org/wiki/File:The_horn_of_a_Bluebird_railcar.ogg
+拍手 Sound Effects - Applause after a concert.ogg (Amada44) CC0 https://commons.wikimedia.org/wiki/File:Sound_Effects_-_Applause_after_a_concert.ogg
+歓声 Clapping hurray.ogg (starlite / pdsounds.org) Public domain https://commons.wikimedia.org/wiki/File:Clapping_hurray.ogg
+花火 Part of fireworks.ogg / Fireworks piece.ogg (stephan / pdsounds.org) Public domain https://commons.wikimedia.org/wiki/File:Part_of_fireworks.ogg https://commons.wikimedia.org/wiki/File:Fireworks_piece.ogg
+鐘 Bienenkorbglocke.1133.Hz.ogg (Membeth) CC0 https://commons.wikimedia.org/wiki/File:Bienenkorbglocke.1133.Hz.ogg
+ねこ Meow of a Siamese cat - freemaster2.wav (freemaster2) CC0 https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav
+
+==== 街の地図（js/maps.js・img/map/*.jpg）====
+道・建物・水面：国土地理院 最適化ベクトルタイル（試験公開）を加工して作成 https://maps.gsi.go.jp/vector/
+公園・田畑・線路・高い建物・場所の位置：© OpenStreetMap contributors（ODbL 1.0） https://www.openstreetmap.org/copyright
+  js/maps.js は OpenStreetMap のデータから作ったもので、同じ ODbL 1.0 で使えます。 https://opendatacommons.org/licenses/odbl/1-0/
+町の形と名前：「令和2年国勢調査町丁・字等別境界データ」（e-Stat）を加工／『国勢調査町丁・字等別境界データセット』（CODH作成・CC BY 4.0） https://geoshape.ex.nii.ac.jp/ka/
+
+==== 立体の街の質感（img/tex/*.jpg）====
+下の CC0 1.0 の写真を、小さくして色をととのえ、1枚にまとめたもの（道具/sozai.py）。本だな・格子の窓・水面のゆれは自作。
+（CC0 1.0 : https://creativecommons.org/publicdomain/zero/1.0/ ・表示の義務はなし。出どころの控えとして書く）
+[ambientCG.com] ビルの壁 Facade001 / Facade006 / Facade018A / Facade019A / Facade020A  https://ambientcg.com/view?id=Facade001 ほか（ライセンス https://docs.ambientcg.com/license/ ）
+[Poly Haven] https://polyhaven.com/license
+  brick_wall_09 / large_red_bricks（レンガ） wood_planks（木の板） painted_plaster_wall（しっくい） concrete_wall_008（コンクリート） grey_roof_tiles（屋根） corrugated_iron_02（波板） clean_asphalt（道） leafy_grass（芝・木の葉） coast_sand_01（砂）
+  evening_road_01_puresky（空。背景と映りこみ）
