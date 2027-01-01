@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#62c8ff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<title>井と丸の街 ― 本屋さんの陣とりすごろく</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚚</text></svg>">
+<link rel="stylesheet" href="css/style.css?v=31">
+</head>
+<body class="menu">
+<div id="menu"><div id="mbox"></div></div>
+<div id="app">
+  <div id="left">
+    <div id="stage"></div>
+    <button id="mini" aria-label="街ぜんぶを見る"></button>
+    <div id="top"><span id="goal"></span><span id="rnd"></span><span id="net"></span></div>
+    <div id="mine" hidden></div>
+    <button id="bMe" hidden>自分にもどす</button>
+    <div id="toast"></div>
+    <div id="tip"></div>
+    <div id="pops"></div>
+    <div id="bubs"></div>
+  </div>
+  <div id="btns"><button id="bBack" hidden>もどる</button><button id="bAll"><b>🗺️</b>街を見る</button><div id="tabs"><button data-m="kabu"><b>📈</b>株</button><button data-m="shops"><b>🏠</b>お店</button><button data-m="help"><b>❓</b>遊び方</button><button data-m="menu"><b>⚙️</b>メニュー</button></div><button id="bSnd"></button></div>
+  <div id="right"><div id="ask"></div></div>
+  <div id="hud"></div>
+  <div id="card"></div>
+  <div id="manga"></div>
+  <div id="modal" hidden></div>
+</div>
+<noscript>このゲームは JavaScript を使います。</noscript>
+<script src="lib/mqtt.min.js?v=31" defer></script>
+<script src="lib/qrcode.js?v=31" defer></script>
+<script type="module" src="js/main.js?v=31"></script>
+</body>
+</html>
